@@ -29,7 +29,6 @@ body {
 
 img {
   display: block;
-  max-width: 100%;
 }
 
 a {
@@ -42,6 +41,10 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
+.brand-logo {
+  max-width: 46px;
+  height: auto;
+}
 .site-header {
   position: fixed;
   inset: 0 0 auto;
